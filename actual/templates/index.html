@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Classroom Assistant</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f8fa;
+            text-align: center;
+            margin-top: 50px;
+        }
+        h1 { color: #333; }
+        video {
+            border: 2px solid #333;
+            border-radius: 8px;
+            width: 640px;
+            height: 480px;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #0078D4;
+            border: none;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+        button:hover {
+            background-color: #005fa3;
+        }
+    </style>
+</head>
+<body>
+    <h1>📚 AI Classroom Assistant Dashboard</h1>
+    <p>Live camera feed below (if camera connected):</p>
+    <video src="/video_feed" autoplay></video>
+    <p><button onclick="window.location.reload()">🔄 Refresh</button></p>
+</body>
+</html>
